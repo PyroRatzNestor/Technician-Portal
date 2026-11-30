@@ -86,7 +86,17 @@ hydraulics, electrical, wiring, precipitation and source-specific lookups.
 Calculators run inside this card with saved inputs and **Add result to notes**;
 the same tools remain available from their contextual troubleshooting links.
 The quick card and Field Bench can show the same calculator without conflicting
-controls. PSI-to-head conversion is not itself a complete TDH calculation.
+controls or overwriting each other's saved inputs. Quick and contextual
+calculators initialize from the prior shared inputs if no separate saved
+inputs exist. PSI-to-head conversion is not itself a complete TDH calculation.
+
+**Drip precipitation / flow** uses the entered emitter flow and spacing to
+estimate average application rate and flow per 100 feet of emitter tubing.
+Optionally enter the total emitter tubing length or irrigated area for separate
+zone-flow estimates. Area estimates assume uniform full coverage; installed
+length excludes supply and flush headers. These estimates do not verify
+pressure loss, maximum lateral length, uniformity or soil intake. Confirm
+product-specific flow at operating pressure and limits with the manufacturer.
 
 ## Commissioned drive setup & PID troubleshooting
 
