@@ -14,6 +14,7 @@ No build step, dependencies, accounts or backend are required.
 - `references.html`: library entry points, source policy and limitations.
 - `help.html`: quick start, local-storage/backups, safety and feedback.
 - `assets/portal.css`: shared portal styling, navigation and responsive layout.
+- `assets/siteone-logo.png`: SiteOne Green Tech logo shown in the upper-right corner of every page.
 - `assets/directory.js`: client-side filtering of the tool directory.
 - `data/troubleshooting.js`: diagnostic questions, decisions and result guidance,
   kept separate from dashboard rendering and calculators.
